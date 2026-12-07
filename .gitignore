@@ -5,14 +5,15 @@
 *.keystore
 keystore.properties
 
-# 超大运行时数据（自行准备）
+# 超大运行时数据（自行准备：rootfs / 数据库快照 / 地图数据）
 assets/env.zip
 assets/*.zip
-lib/
-tools/
 build/
-*.log
+
+# 构建工具（体积大且各平台不同，按 docs/构建说明.md 自备）
+tools/
 
 # 系统垃圾
 .DS_Store
 Thumbs.db
+*.log
